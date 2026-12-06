@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      # `npm test` runs node:test against a fake agy binary and scratch git repos.
+      # Nothing to install: no dependencies, no build step, and the suite never
+      # calls a real model.
+      - run: npm test

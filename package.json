@@ -1,0 +1,26 @@
+{
+  "name": "gemini-agent",
+  "version": "0.1.0",
+  "description": "Hand one task to a headless Gemini agent (Google Antigravity CLI) with a throwaway worktree, read-only mode, resume and a deadline, in a single dependency-free TypeScript file",
+  "type": "module",
+  "license": "MIT",
+  "author": "Sergei Tarassov",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "gemini-agent": "./gemini-agent.ts"
+  },
+  "scripts": {
+    "test": "node --test --experimental-strip-types --disable-warning=ExperimentalWarning test/*.test.ts"
+  },
+  "keywords": [
+    "gemini",
+    "antigravity",
+    "agy",
+    "agent",
+    "claude-code",
+    "subagent",
+    "llm"
+  ]
+}
